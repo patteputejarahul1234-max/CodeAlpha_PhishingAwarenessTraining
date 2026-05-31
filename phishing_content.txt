@@ -1,0 +1,68 @@
+PHISHING AWARENESS TRAINING
+
+1. Introduction
+   Phishing is a cyber attack where attackers impersonate trusted organizations or individuals to steal sensitive information such as usernames, passwords, banking credentials, and personal data.
+
+2. Types of Phishing
+
+* Email Phishing
+* Spear Phishing
+* Whaling
+* Smishing (SMS Phishing)
+* Vishing (Voice Phishing)
+
+3. Signs of a Phishing Email
+
+* Suspicious sender email address
+* Urgent or threatening language
+* Unexpected attachments
+* Requests for personal information
+* Poor spelling and grammar
+* Suspicious links
+
+4. Identifying Fake Websites
+
+* Missing HTTPS security
+* Strange domain names
+* Poor website design
+* Unusual login requests
+* Pop-up warnings
+
+5. Social Engineering Techniques
+
+* Fear tactics
+* Urgency
+* Curiosity
+* Trust exploitation
+* Impersonation
+
+6. Prevention Measures
+
+* Verify sender identity
+* Avoid clicking unknown links
+* Use Multi-Factor Authentication (MFA)
+* Use strong passwords
+* Keep software updated
+* Report suspicious emails
+
+7. Real-World Examples
+
+* Fake bank account alerts
+* Fake courier delivery notifications
+* Fake job offers
+* Fake social media login pages
+
+8. Quick Quiz
+
+9. What is phishing?
+
+10. What is spear phishing?
+
+11. Name two signs of a phishing email.
+
+12. Why is HTTPS important?
+
+13. What should you do before clicking a link?
+
+14. Conclusion
+    Cybersecurity awareness is the first line of defense against phishing attacks. Users should remain alert and verify all suspicious communications before taking action.
